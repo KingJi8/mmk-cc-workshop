@@ -1,0 +1,37 @@
+{
+  "channels": [
+    {
+      "name": "한경글로벌마켓",
+      "channel_id": "UCWskYkV4c4S9D__rsfOl2JA",
+      "enabled": true
+    },
+    {
+      "name": "한국경제TV",
+      "channel_id": "UCF8AeLlUbEpKju6v1H6p8Eg",
+      "enabled": true
+    },
+    {
+      "name": "증시각도기TV",
+      "channel_id": "UCdOjVxkj5JA0iDu3_xcsTyQ",
+      "enabled": true
+    },
+    {
+      "name": "슈카월드",
+      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+      "enabled": true
+    }
+  ],
+  "filter": {
+    "exclude_keywords": ["#shorts", "shorts", "라이브", "LIVE"],
+    "max_age_hours": 24
+  },
+  "slack": {
+    "webhook_url": "PLACEHOLDER"
+  },
+  "notion": {
+    "database_id": "PLACEHOLDER"
+  },
+  "processing": {
+    "max_transcript_chars": 15000
+  }
+}
